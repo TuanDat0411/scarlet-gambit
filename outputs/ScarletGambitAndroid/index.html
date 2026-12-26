@@ -10,9 +10,9 @@
   <header><div class="brand"><span class="brand-mark">♠</span><div><div class="eyebrow">BÀN CHIẾN THUẬT</div><h1>Scarlet <em>Gambit</em></h1></div></div><button id="install" class="icon-btn" aria-label="Cài ứng dụng" hidden>＋</button></header>
   <section class="hero"><div><div class="eyebrow">TRỢ LÝ QUYẾT ĐỊNH</div><h2>Đọc tay bài.<br><em>Chọn nước đi.</em></h2><p>Scarlet Gambit phát 8 lá: chọn 5 lá để chơi hoặc chọn bài bỏ để đổi.</p></div><div class="seal">SG<br><small>FIELD KIT</small></div></section>
   <section class="panel camera-panel"><div class="section-head"><div><span class="step">01</span><h3>Quét bàn bài</h3></div><span class="live"><i></i> CAMERA</span></div>
-    <div class="camera-box" id="cameraBox"><video id="video" autoplay playsinline muted hidden></video><img id="snapshot" alt="Ảnh bàn bài" hidden><div class="camera-placeholder" id="placeholder"><div class="scan-icon">▣</div><b>Khung hình bàn chơi</b><span>Đưa 8 lá bài vào vùng sáng</span></div><div class="scan-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
-    <div class="camera-actions"><button id="startCamera" class="button secondary">Mở camera</button><button id="capture" class="button primary" disabled>Chụp ảnh</button><label class="button text" for="photoInput">Chọn ảnh</label><input id="photoInput" type="file" accept="image/*" capture="environment" hidden></div>
-    <p class="hint">Ảnh giúp bạn đối chiếu lá bài. Nhập/xác nhận lá bên dưới để tránh đọc nhầm biểu tượng chất.</p>
+    <div class="camera-box" id="cameraBox"><video id="video" autoplay playsinline muted hidden></video><img id="snapshot" alt="Ảnh bàn bài" hidden><div class="camera-placeholder" id="placeholder"><div class="scan-icon">▣</div><b>Khung quét hàng bài</b><span>Đưa trọn màn Silver Palace vào khung</span></div><div class="scan-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+    <div class="camera-actions"><button id="startCamera" class="button secondary">Mở camera</button><button id="scanNow" class="button primary" disabled>Quét 8 lá</button><label class="button text" for="photoInput">Quét ảnh</label><input id="photoInput" type="file" accept="image/*" capture="environment" hidden></div>
+    <p id="scanStatus" class="hint">Quét trực tiếp màn hình khác, hoặc chọn ảnh chụp màn hình. Nhận diện chạy trên thiết bị; kiểm tra kết quả trước khi dùng.</p>
   </section>
   <section class="panel hand-panel"><div class="section-head"><div><span class="step">02</span><h3>Nhập 8 lá bài</h3></div><button id="clear" class="clear-btn">Xóa</button></div>
     <div class="cards" id="cards"></div>
@@ -22,5 +22,5 @@
   </section>
   <section id="result" class="panel result-panel" hidden><div class="section-head"><div><span class="step">03</span><h3>Gợi ý nước đi</h3></div><span class="badge">XÁC SUẤT</span></div><div id="resultBody"></div></section>
   <footer><span>SCARLET GAMBIT</span><span>Trợ lý xác suất • Chơi có chiến thuật</span></footer>
-</main><canvas id="canvas" hidden></canvas><script src="app.js"></script>
+</main><canvas id="canvas" hidden></canvas><script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script><script src="app.js"></script>
 </body></html>
