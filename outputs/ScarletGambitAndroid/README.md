@@ -9,7 +9,8 @@ Trong repo có workflow `.github/workflows/pages.yml` để tự deploy thư m�
 ## Cách dùng
 
 1. Mở camera sau hoặc chọn ảnh chụp màn chơi.
-2. Xác nhận hạng và chất của từng lá trong 5 ô. Biểu tượng chất theo bộ Scarlet Vine: ♥ Rose, ♣ Feather, ♦ Snowflake, ♠ Moon.
-3. Chọn số lượt đổi còn lại rồi nhấn **Tính nước đi tốt nhất**.
+2. Xác nhận hạng và chất của cả 8 lá. Biểu tượng chất theo bộ Scarlet Vine: ♥ Rose, ♣ Feather, ♦ Snowflake, ♠ Moon.
+3. Nhập số lượt Play và Discard còn lại (mặc định 4 mỗi loại).
+4. Nhấn **Chọn: chơi hay bỏ bài**. App liệt kê 5 lá tốt nhất để Play ngay và tối đa 5 lá nên Discard để đổi.
 
-Ứng dụng mô phỏng các phương án giữ/bỏ theo bộ 52 lá chuẩn và xếp hạng tay bài poker. Camera hiện chụp/hiển thị khung hình để đối chiếu; ứng dụng chưa tự nhận dạng lá từ ảnh. Điểm Scarlet Gambit còn chịu ảnh hưởng bởi Chip, Integrity, Informant và các nâng cấp, vì vậy kết quả là gợi ý xác suất theo hạng tay bài chứ không phải dự đoán điểm chính xác.
+Ứng dụng dùng 8 lá đang có, tìm tay 5 lá tốt nhất để Play, rồi mô phỏng các phương án Discard tối đa 5 lá và chọn tay 5 lá tốt nhất sau khi rút thay thế. Camera hiện chụp/hiển thị khung hình để đối chiếu; ứng dụng chưa tự nhận dạng lá từ ảnh. Mô phỏng giả định bộ 52 lá chuẩn và chưa tính lá đã ra khỏi bộ, cấp Chip/Integrity, Informant, Wax Seal hay luật deck đặc biệt. Vì vậy kết quả là gợi ý xác suất, không phải dự đoán điểm chính xác.

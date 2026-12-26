@@ -8,16 +8,17 @@
 <body>
 <main class="app">
   <header><div class="brand"><span class="brand-mark">♠</span><div><div class="eyebrow">BÀN CHIẾN THUẬT</div><h1>Scarlet <em>Gambit</em></h1></div></div><button id="install" class="icon-btn" aria-label="Cài ứng dụng" hidden>＋</button></header>
-  <section class="hero"><div><div class="eyebrow">TRỢ LÝ QUYẾT ĐỊNH</div><h2>Đọc tay bài.<br><em>Chọn nước đi.</em></h2><p>Chụp màn hình bàn chơi, xác nhận 5 lá rồi xem nên giữ lá nào.</p></div><div class="seal">SG<br><small>FIELD KIT</small></div></section>
+  <section class="hero"><div><div class="eyebrow">TRỢ LÝ QUYẾT ĐỊNH</div><h2>Đọc tay bài.<br><em>Chọn nước đi.</em></h2><p>Scarlet Gambit phát 8 lá: chọn 5 lá để chơi hoặc chọn bài bỏ để đổi.</p></div><div class="seal">SG<br><small>FIELD KIT</small></div></section>
   <section class="panel camera-panel"><div class="section-head"><div><span class="step">01</span><h3>Quét bàn bài</h3></div><span class="live"><i></i> CAMERA</span></div>
-    <div class="camera-box" id="cameraBox"><video id="video" autoplay playsinline muted hidden></video><img id="snapshot" alt="Ảnh bàn bài" hidden><div class="camera-placeholder" id="placeholder"><div class="scan-icon">▣</div><b>Khung hình bàn chơi</b><span>Đưa 5 lá bài vào vùng sáng</span></div><div class="scan-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+    <div class="camera-box" id="cameraBox"><video id="video" autoplay playsinline muted hidden></video><img id="snapshot" alt="Ảnh bàn bài" hidden><div class="camera-placeholder" id="placeholder"><div class="scan-icon">▣</div><b>Khung hình bàn chơi</b><span>Đưa 8 lá bài vào vùng sáng</span></div><div class="scan-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
     <div class="camera-actions"><button id="startCamera" class="button secondary">Mở camera</button><button id="capture" class="button primary" disabled>Chụp ảnh</button><label class="button text" for="photoInput">Chọn ảnh</label><input id="photoInput" type="file" accept="image/*" capture="environment" hidden></div>
     <p class="hint">Ảnh giúp bạn đối chiếu lá bài. Nhập/xác nhận lá bên dưới để tránh đọc nhầm biểu tượng chất.</p>
   </section>
-  <section class="panel hand-panel"><div class="section-head"><div><span class="step">02</span><h3>Nhập 5 lá bài</h3></div><button id="clear" class="clear-btn">Xóa</button></div>
+  <section class="panel hand-panel"><div class="section-head"><div><span class="step">02</span><h3>Nhập 8 lá bài</h3></div><button id="clear" class="clear-btn">Xóa</button></div>
     <div class="cards" id="cards"></div>
-    <div class="round-control"><label for="draws">Số lượt đổi bài còn lại</label><div class="stepper"><button id="minus" aria-label="Giảm lượt">−</button><strong id="drawCount">1</strong><button id="plus" aria-label="Tăng lượt">＋</button></div></div>
-    <button id="analyze" class="button primary analyze" disabled><span>✦</span> Tính nước đi tốt nhất</button>
+    <div class="round-control"><label>Số lượt chơi còn lại</label><div class="stepper"><button id="playMinus" aria-label="Giảm lượt chơi">−</button><strong id="playCount">4</strong><button id="playPlus" aria-label="Tăng lượt chơi">＋</button></div></div>
+    <div class="round-control compact"><label>Số lượt bỏ/đổi còn lại</label><div class="stepper"><button id="discardMinus" aria-label="Giảm lượt bỏ">−</button><strong id="discardCount">4</strong><button id="discardPlus" aria-label="Tăng lượt bỏ">＋</button></div></div>
+    <button id="analyze" class="button primary analyze" disabled><span>✦</span> Chọn: chơi hay bỏ bài</button>
   </section>
   <section id="result" class="panel result-panel" hidden><div class="section-head"><div><span class="step">03</span><h3>Gợi ý nước đi</h3></div><span class="badge">XÁC SUẤT</span></div><div id="resultBody"></div></section>
   <footer><span>SCARLET GAMBIT</span><span>Trợ lý xác suất • Chơi có chiến thuật</span></footer>
